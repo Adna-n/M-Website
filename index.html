@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HelpHub AI — Community Support Network</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 1 — LOGIN / SIGNUP  (Image 10)
+═══════════════════════════════════════ -->
+<div id="pg-login" class="page active">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-home')">Home</a>
+      <a onclick="go('pg-explore')">Explore</a>
+      <a onclick="go('pg-leaderboard')">Leaderboard</a>
+    </div>
+  </nav>
+ 
+  <div class="login-wrap">
+ 
+    <div class="login-left">
+      <p class="eyebrow light">COMMUNITY ACCESS</p>
+      <h1>Enter the support network.</h1>
+      <p class="login-blurb">Choose a demo identity, set your role, and jump into a multi-page product flow designed for asking, offering, and tracking help with a premium interface.</p>
+      <ul class="bullet-list">
+        <li>Role-based entry for Need Help, Can Help, or Both</li>
+        <li>Direct path into dashboard, requests, AI Center, and community feed</li>
+        <li>Persistent demo session powered by LocalStorage</li>
+      </ul>
+    </div>
+ 
+    <div class="login-right">
+      <p class="eyebrow teal">LOGIN / SIGNUP</p>
+      <h2>Authenticate your community profile</h2>
+ 
+      <div class="field-group">
+        <label>Select demo user</label>
+        <select id="sel-user">
+          <option>Ayesha Khan</option>
+          <option>Hassan Ali</option>
+          <option>Sara Noor</option>
+        </select>
+      </div>
+ 
+      <div class="field-group">
+        <label>Role selection</label>
+        <select id="sel-role">
+          <option>Both</option>
+          <option>Need Help</option>
+          <option>Can Help</option>
+        </select>
+      </div>
+ 
+      <div class="two-col">
+        <div class="field-group">
+          <label>Email</label>
+          <input type="email" value="community@helphub.ai"/>
+        </div>
+        <div class="field-group">
+          <label>Password</label>
+          <input type="password" value="demo1234"/>
+        </div>
+      </div>
+ 
+      <button class="btn-green full" onclick="doLogin()">Continue to dashboard</button>
+    </div>
+ 
+  </div>
+</div><!-- /pg-login -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 2 — HOME / LANDING  (Image 9)
+═══════════════════════════════════════ -->
+<div id="pg-home" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a class="active" onclick="go('pg-home')">Home</a>
+      <a onclick="go('pg-explore')">Explore</a>
+      <a onclick="go('pg-leaderboard')">Leaderboard</a>
+      <a onclick="go('pg-ai-center')">AI Center</a>
+      <span class="live-pill">Live community signals</span>
+      <button class="btn-green" onclick="go('pg-login')">Join the platform</button>
+    </div>
+  </nav>
+ 
+  <!-- Hero split -->
+  <section class="home-hero">
+    <div class="hero-left">
+      <p class="eyebrow muted">SMIT GRAND CODING NIGHT 2026</p>
+      <h1 class="hero-h1">Find help faster.<br/>Become help<br/>that matters.</h1>
+      <p class="hero-sub">HelpHub AI is a community-powered support network for students, mentors, creators, and builders. Ask for help, offer help, track impact, and let AI surface smarter matches across the platform.</p>
+      <div class="btn-row">
+        <button class="btn-green" onclick="go('pg-explore')">Open product demo</button>
+        <button class="btn-outline" onclick="go('pg-create')">Post a request</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hnum">384+</span><span class="hlabel">Members</span><span class="hdesc">Students, mentors, and helpers in the loop.</span></div>
+        <div class="hstat"><span class="hnum">72+</span><span class="hlabel">Requests</span><span class="hdesc">Support posts shared across learning journeys.</span></div>
+        <div class="hstat"><span class="hnum">69+</span><span class="hlabel">Solved</span><span class="hdesc">Problems resolved through fast community action.</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="dark-card">
+        <h3>More than a form.<br/>More like an ecosystem.</h3>
+        <p class="dark-sub">A polished multi-page experience inspired by product platforms, with AI summaries, trust scores, contribution signals, notifications, and leaderboard momentum built directly in HTML, CSS, JavaScript, and LocalStorage.</p>
+        <div class="feature-stack">
+          <div class="feat-item">
+            <strong>AI request intelligence</strong>
+            <p>Auto-categorization, urgency detection, tags, rewrite suggestions, and trend snapshots.</p>
+          </div>
+          <div class="feat-item">
+            <strong>Community trust graph</strong>
+            <p>Badges, helper rankings, trust score boosts, and visible contribution history.</p>
+          </div>
+          <div class="feat-item feat-green">
+            <strong class="big-pct">100%</strong>
+            <p>Top trust score currently active across the sample mentor network.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- Core flow -->
+  <section class="home-section">
+    <p class="eyebrow muted">CORE FLOW</p>
+    <div class="section-hrow">
+      <h2>From struggling alone to solving together</h2>
+      <button class="btn-sm-outline" onclick="go('pg-explore')">Try onboarding AI</button>
+    </div>
+    <div class="three-grid">
+      <div class="info-card">
+        <h4>Ask for help clearly</h4>
+        <p>Create structured requests with category, urgency, AI suggestions, and tags that attract the right people.</p>
+      </div>
+      <div class="info-card">
+        <h4>Discover the right people</h4>
+        <p>Use the explore feed, helper lists, notifications, and messaging to move quickly once a match happens.</p>
+      </div>
+      <div class="info-card">
+        <h4>Track real contribution</h4>
+        <p>Trust scores, badges, solved requests, and rankings help the community recognize meaningful support.</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- Featured Requests -->
+  <section class="home-section">
+    <div class="section-hrow">
+      <h2>Community problems currently in motion</h2>
+      <button class="btn-sm-outline" onclick="go('pg-explore')">View full feed</button>
+    </div>
+    <div class="three-grid">
+ 
+      <div class="req-card" onclick="go('pg-detail')">
+        <div class="badge-row">
+          <span class="badge cat">Web Development</span>
+          <span class="badge high">High</span>
+          <span class="badge solved">Solved</span>
+        </div>
+        <h4>Need help</h4>
+        <p class="req-desc">helpn needed</p>
+        <div class="req-footer">
+          <div><strong>Ayesha Khan</strong><span class="meta">Karachi • 1 helper interested</span></div>
+          <span class="open-btn">Open details</span>
+        </div>
+      </div>
+ 
+      <div class="req-card" onclick="go('pg-detail')">
+        <div class="badge-row">
+          <span class="badge cat">Web Development</span>
+          <span class="badge high">High</span>
+          <span class="badge solved">Solved</span>
+        </div>
+        <h4>Need help making my portfolio responsive before demo day</h4>
+        <p class="req-desc">My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</p>
+        <div class="skill-row">
+          <span class="badge skill">HTML/CSS</span>
+          <span class="badge skill">Responsive</span>
+          <span class="badge skill">Portfolio</span>
+        </div>
+        <div class="req-footer">
+          <div><strong>Sara Noor</strong><span class="meta">Karachi • 1 helper interested</span></div>
+          <span class="open-btn">Open details</span>
+        </div>
+      </div>
+ 
+      <div class="req-card" onclick="go('pg-detail')">
+        <div class="badge-row">
+          <span class="badge cat2">Design</span>
+          <span class="badge med">Medium</span>
+          <span class="badge open-s">Open</span>
+        </div>
+        <h4>Looking for Figma feedback on a volunteer event poster</h4>
+        <p class="req-desc">I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</p>
+        <div class="skill-row">
+          <span class="badge skill">Figma</span>
+          <span class="badge skill">Poster</span>
+          <span class="badge skill">Design Review</span>
+        </div>
+        <div class="req-footer">
+          <div><strong>Ayesha Khan</strong><span class="meta">Lahore • 1 helper interested</span></div>
+          <span class="open-btn">Open details</span>
+        </div>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <footer class="site-foot">HelpHub AI is built as a premium-feel, multi-page community support product using HTML, CSS, JavaScript, and LocalStorage.</footer>
+ 
+</div><!-- /pg-home -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 3 — EXPLORE / FEED  (Image 1)
+═══════════════════════════════════════ -->
+<div id="pg-explore" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-dashboard')">Dashboard</a>
+      <a class="active">Explore</a>
+      <a onclick="go('pg-leaderboard')">Leaderboard</a>
+      <a onclick="go('pg-notifications')">Notifications</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">EXPLORE / FEED</p>
+    <h1>Browse help requests with filterable community context.</h1>
+    <p>Filter by category, urgency, skills, and location to surface the best matches.</p>
+  </div>
+ 
+  <div class="explore-grid">
+ 
+    <!-- Filter sidebar -->
+    <aside class="filter-side">
+      <p class="eyebrow muted">FILTERS</p>
+      <h3>Refine the feed</h3>
+ 
+      <div class="field-group mt20">
+        <label>Category</label>
+        <select>
+          <option>All categories</option>
+          <option>Web Development</option>
+          <option>Design</option>
+          <option>Career</option>
+        </select>
+      </div>
+ 
+      <div class="field-group">
+        <label>Urgency</label>
+        <select>
+          <option>All urgency levels</option>
+          <option>High</option>
+          <option>Medium</option>
+          <option>Low</option>
+        </select>
+      </div>
+ 
+      <div class="field-group">
+        <label>Skills</label>
+        <input type="text" placeholder="React, Figma, Git/GitHub"/>
+      </div>
+ 
+      <div class="field-group">
+        <label>Location</label>
+        <input type="text" placeholder="Karachi, Lahore, Remote"/>
+      </div>
+    </aside>
+ 
+    <!-- Feed -->
+    <main class="feed-col">
+ 
+      <div class="req-card" onclick="go('pg-detail')">
+        <div class="badge-row">
+          <span class="badge cat">Web Development</span>
+          <span class="badge high">High</span>
+          <span class="badge solved">Solved</span>
+        </div>
+        <h4>Need help</h4>
+        <p class="req-desc">helpn needed</p>
+        <div class="req-footer">
+          <div><strong>Ayesha Khan</strong><span class="meta">Karachi • 1 helper interested</span></div>
+          <span class="open-btn">Open details</span>
+        </div>
+      </div>
+ 
+      <div class="req-card" onclick="go('pg-detail')">
+        <div class="badge-row">
+          <span class="badge cat">Web Development</span>
+          <span class="badge high">High</span>
+          <span class="badge solved">Solved</span>
+        </div>
+        <h4>Need help making my portfolio responsive before demo day</h4>
+        <p class="req-desc">My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</p>
+        <div class="skill-row">
+          <span class="badge skill">HTML/CSS</span>
+          <span class="badge skill">Responsive</span>
+          <span class="badge skill">Portfolio</span>
+        </div>
+        <div class="req-footer">
+          <div><strong>Sara Noor</strong><span class="meta">Karachi • 1 helper interested</span></div>
+          <span class="open-btn">Open details</span>
+        </div>
+      </div>
+ 
+      <div class="req-card" onclick="go('pg-detail')">
+        <div class="badge-row">
+          <span class="badge cat2">Design</span>
+          <span class="badge med">Medium</span>
+          <span class="badge open-s">Open</span>
+        </div>
+        <h4>Looking for Figma feedback on a volunteer event poster</h4>
+        <p class="req-desc">I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</p>
+        <div class="skill-row">
+          <span class="badge skill">Figma</span>
+          <span class="badge skill">Poster</span>
+          <span class="badge skill">Design Review</span>
+        </div>
+        <div class="req-footer">
+          <div><strong>Ayesha Khan</strong><span class="meta">Lahore • 1 helper interested</span></div>
+          <span class="open-btn">Open details</span>
+        </div>
+      </div>
+ 
+      <div class="req-card" onclick="go('pg-detail')">
+        <div class="badge-row">
+          <span class="badge cat3">Career</span>
+          <span class="badge low">Low</span>
+          <span class="badge solved">Solved</span>
+        </div>
+        <h4>Need mock interview support for internship applications</h4>
+        <p class="req-desc">Applying to frontend internships and need someone to practice behavioral and technical interview questions with me.</p>
+        <div class="skill-row">
+          <span class="badge skill">Interview Prep</span>
+          <span class="badge skill">Career</span>
+          <span class="badge skill">Frontend</span>
+        </div>
+        <div class="req-footer">
+          <div><strong>Sara Noor</strong><span class="meta">Remote • 2 helpers interested</span></div>
+          <span class="open-btn">Open details</span>
+        </div>
+      </div>
+ 
+    </main>
+  </div>
+ 
+</div><!-- /pg-explore -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 4 — REQUEST DETAIL  (Image 2)
+═══════════════════════════════════════ -->
+<div id="pg-detail" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-dashboard')">Dashboard</a>
+      <a onclick="go('pg-explore')">Explore</a>
+      <a onclick="go('pg-messages')">Messages</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">REQUEST DETAIL</p>
+    <div class="badge-row">
+      <span class="badge cat3">Career</span>
+      <span class="badge low">Low</span>
+      <span class="badge solved">Solved</span>
+    </div>
+    <h1>Need mock interview support for internship applications</h1>
+    <p>Applying to frontend internships and need someone to practice behavioral and technical interview questions with me.</p>
+  </div>
+ 
+  <div class="detail-grid">
+ 
+    <!-- Left column -->
+    <div class="detail-main">
+ 
+      <div class="card">
+        <p class="eyebrow muted">AI SUMMARY</p>
+        <div class="ai-hdr">
+          <span class="hbox sm">H</span>
+          <strong>HelpHub AI</strong>
+        </div>
+        <p class="ai-body">Career coaching request focused on confidence-building, behavioral answers, and entry-level frontend interviews.</p>
+        <div class="skill-row mt10">
+          <span class="badge skill">Interview Prep</span>
+          <span class="badge skill">Career</span>
+          <span class="badge skill">Frontend</span>
+        </div>
+      </div>
+ 
+      <div class="card">
+        <p class="eyebrow muted">ACTIONS</p>
+        <div class="btn-row">
+          <button class="btn-green" onclick="showToast('You offered to help! 🙌')">I can help</button>
+          <button class="btn-outline-dark" onclick="showToast('Marked as solved ✅')">Mark as solved</button>
+        </div>
+      </div>
+ 
+    </div>
+ 
+    <!-- Right column -->
+    <div class="detail-side">
+ 
+      <div class="card">
+        <p class="eyebrow muted">REQUESTER</p>
+        <div class="topnav" style="padding:12px 0;background:transparent;border:none;position:static">
+          <div class="brand" style="font-size:13px">
+            <span class="hbox sm">H</span>HelpHub AI
+          </div>
+          <div class="nav-right" style="gap:10px">
+            <a onclick="go('pg-dashboard')">Dashboard</a>
+            <a onclick="go('pg-explore')">Explore</a>
+            <a onclick="go('pg-messages')">Messages</a>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="card">
+        <p class="eyebrow muted">HELPERS</p>
+        <h4 style="margin-bottom:16px">People ready to support</h4>
+ 
+        <div class="helper-row">
+          <div class="avatar av-teal">AK</div>
+          <div class="helper-info">
+            <strong>Ayesha Khan</strong>
+            <span>Figma, UI/UX, HTML/CSS</span>
+          </div>
+          <span class="trust-tag">Trust 100%</span>
+        </div>
+ 
+        <div class="helper-row">
+          <div class="avatar av-orange">HA</div>
+          <div class="helper-info">
+            <strong>Hassan Ali</strong>
+            <span>JavaScript, React, Git/GitHub</span>
+          </div>
+          <span class="trust-tag">Trust 88%</span>
+        </div>
+ 
+      </div>
+    </div>
+ 
+  </div>
+ 
+</div><!-- /pg-detail -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 5 — CREATE REQUEST  (Image 5)
+═══════════════════════════════════════ -->
+<div id="pg-create" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-dashboard')">Dashboard</a>
+      <a onclick="go('pg-explore')">Explore</a>
+      <a class="pill-link active">Create Request</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">CREATE REQUEST</p>
+    <h1>Turn a rough problem into a clear help request.</h1>
+    <p>Use built-in AI suggestions for category, urgency, tags, and a stronger description rewrite.</p>
+  </div>
+ 
+  <div class="create-grid">
+ 
+    <div class="card">
+      <div class="field-group">
+        <label>Title</label>
+        <input type="text" id="req-title" placeholder="Need review on my JavaScript quiz app before submission" oninput="liveAI()"/>
+      </div>
+      <div class="field-group">
+        <label>Description</label>
+        <textarea id="req-desc" rows="5" placeholder="Explain the challenge, your current progress, deadline, and what kind of help would be useful." oninput="liveAI()"></textarea>
+      </div>
+      <div class="two-col">
+        <div class="field-group">
+          <label>Tags</label>
+          <input type="text" id="req-tags" placeholder="JavaScript, Debugging, Review"/>
+        </div>
+        <div class="field-group">
+          <label>Category</label>
+          <select id="req-cat">
+            <option>Web Development</option>
+            <option>Design</option>
+            <option>Career</option>
+            <option>Data Science</option>
+          </select>
+        </div>
+      </div>
+      <div class="field-group">
+        <label>Urgency</label>
+        <select id="req-urg">
+          <option>High</option>
+          <option>Medium</option>
+          <option>Low</option>
+        </select>
+      </div>
+      <div class="btn-row">
+        <button class="btn-outline-dark" onclick="applyAI()">Apply AI suggestions</button>
+        <button class="btn-green" onclick="publishReq()">Publish request</button>
+      </div>
+    </div>
+ 
+    <div class="card ai-panel">
+      <p class="eyebrow teal">AI ASSISTANT</p>
+      <h3>Smart request guidance</h3>
+      <div class="ai-rows">
+        <div class="ai-row"><span>Suggested category</span><strong id="ai-cat">Community</strong></div>
+        <div class="ai-row"><span>Detected urgency</span><strong id="ai-urg">Low</strong></div>
+        <div class="ai-row"><span>Suggested tags</span><strong id="ai-tags">Add more detail for smarter tags</strong></div>
+        <div class="ai-row last"><span>Rewrite suggestion</span><strong id="ai-rewrite">Start describing the challenge to generate a stronger version.</strong></div>
+      </div>
+    </div>
+ 
+  </div>
+ 
+</div><!-- /pg-create -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 6 — MESSAGES  (Image 6)
+═══════════════════════════════════════ -->
+<div id="pg-messages" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-dashboard')">Dashboard</a>
+      <a onclick="go('pg-explore')">Explore</a>
+      <a class="pill-link active">Messages</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">INTERACTION / MESSAGING</p>
+    <h1>Keep support moving through direct communication.</h1>
+    <p>Basic messaging gives helpers and requesters a clear follow-up path once a match happens.</p>
+  </div>
+ 
+  <div class="messages-grid">
+ 
+    <div class="card">
+      <p class="eyebrow muted">CONVERSATION STREAM</p>
+      <h3>Recent messages</h3>
+      <div id="msg-list" class="msg-list">
+        <div class="msg-item">
+          <div class="msg-body">
+            <strong>Ayesha Khan → Sara Noor</strong>
+            <p>I checked your portfolio request. Share the breakpoint screenshots and I can suggest fixes.</p>
+          </div>
+          <div class="msg-time">09:45<br/>AM</div>
+        </div>
+        <div class="msg-item">
+          <div class="msg-body">
+            <strong>Hassan Ali → Ayesha Khan</strong>
+            <p>Your event poster concept is solid. I would tighten the CTA and reduce the background texture.</p>
+          </div>
+          <div class="msg-time">11:10<br/>AM</div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <p class="eyebrow muted">SEND MESSAGE</p>
+      <h3>Start a conversation</h3>
+      <div class="field-group">
+        <label>To</label>
+        <select id="msg-to">
+          <option>Ayesha Khan</option>
+          <option>Hassan Ali</option>
+          <option>Sara Noor</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label>Message</label>
+        <textarea id="msg-body-inp" rows="5" placeholder="Share support details, ask for files, or suggest next steps."></textarea>
+      </div>
+      <button class="btn-green full" onclick="sendMsg()">Send</button>
+    </div>
+ 
+  </div>
+ 
+</div><!-- /pg-messages -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 7 — PROFILE  (Image 7)
+═══════════════════════════════════════ -->
+<div id="pg-profile" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-dashboard')">Dashboard</a>
+      <a onclick="go('pg-explore')">Onboarding</a>
+      <a class="pill-link active">Profile</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">PROFILE</p>
+    <h1 id="prof-name">Ayesha Khan</h1>
+    <p>Both • Karachi</p>
+  </div>
+ 
+  <div class="profile-grid">
+ 
+    <div class="card">
+      <p class="eyebrow muted">PUBLIC PROFILE</p>
+      <h3>Skills and reputation</h3>
+ 
+      <div class="prof-row"><span>Trust score</span><strong>100%</strong></div>
+      <hr class="divider"/>
+      <div class="prof-row"><span>Contributions</span><strong>35</strong></div>
+      <hr class="divider"/>
+ 
+      <div class="field-group mt10">
+        <label>Skills</label>
+        <div class="skill-row">
+          <span class="badge skill">Figma</span>
+          <span class="badge skill">UI/UX</span>
+          <span class="badge skill">HTML/CSS</span>
+          <span class="badge skill">Career Guidance</span>
+        </div>
+      </div>
+ 
+      <div class="field-group mt10">
+        <label>Badges</label>
+        <div class="skill-row">
+          <span class="badge skill">Design Ally</span>
+          <span class="badge skill">Fast Responder</span>
+          <span class="badge skill">Top Mentor</span>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="card">
+      <p class="eyebrow muted">EDIT PROFILE</p>
+      <h3>Update your identity</h3>
+      <div class="two-col">
+        <div class="field-group">
+          <label>Name</label>
+          <input type="text" id="edit-name" value="Ayesha Khan"/>
+        </div>
+        <div class="field-group">
+          <label>Location</label>
+          <input type="text" id="edit-loc" value="Karachi"/>
+        </div>
+      </div>
+      <div class="field-group">
+        <label>Skills</label>
+        <input type="text" id="edit-skills" value="Figma, UI/UX, HTML/CSS, Career Guidance"/>
+      </div>
+      <div class="field-group">
+        <label>Interests</label>
+        <input type="text" id="edit-interests" value="Hackathons, UI/UX, Community Building"/>
+      </div>
+      <button class="btn-green full" onclick="showToast('Profile saved ✅')">Save profile</button>
+    </div>
+ 
+  </div>
+ 
+</div><!-- /pg-profile -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 8 — LEADERBOARD  (Image 4)
+═══════════════════════════════════════ -->
+<div id="pg-leaderboard" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-dashboard')">Dashboard</a>
+      <a onclick="go('pg-explore')">Explore</a>
+      <a class="pill-link active">Leaderboard</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">LEADERBOARD</p>
+    <h1>Recognize the people who keep the community moving.</h1>
+    <p>Trust score, contribution count, and badges create visible momentum for reliable helpers.</p>
+  </div>
+ 
+  <div class="leader-grid">
+ 
+    <div class="card">
+      <p class="eyebrow muted">TOP HELPERS</p>
+      <h3>Rankings</h3>
+ 
+      <div class="rank-row">
+        <div class="avatar av-teal">AK</div>
+        <div class="rank-info">
+          <strong>#1 Ayesha Khan</strong>
+          <span>Figma, UI/UX, HTML/CSS</span>
+        </div>
+        <div class="rank-stat">
+          <strong class="trust-pct">100%</strong>
+          <span>35 contributions</span>
+        </div>
+      </div>
+ 
+      <div class="rank-row">
+        <div class="avatar av-dark">HA</div>
+        <div class="rank-info">
+          <strong>#2 Hassan Ali</strong>
+          <span>JavaScript, React, Git/GitHub</span>
+        </div>
+        <div class="rank-stat">
+          <strong class="trust-pct">88%</strong>
+          <span>24 contributions</span>
+        </div>
+      </div>
+ 
+      <div class="rank-row">
+        <div class="avatar av-orange">SN</div>
+        <div class="rank-info">
+          <strong>#3 Sara Noor</strong>
+          <span>Python, Data Analysis</span>
+        </div>
+        <div class="rank-stat">
+          <strong class="trust-pct">74%</strong>
+          <span>11 contributions</span>
+        </div>
+      </div>
+ 
+    </div>
+ 
+    <div class="card">
+      <p class="eyebrow muted">BADGE SYSTEM</p>
+      <h3>Trust and achievement</h3>
+ 
+      <div class="badge-user-card">
+        <div class="buc-header">
+          <div class="avatar av-teal sm-av">AK</div>
+          <div>
+            <strong>Ayesha Khan</strong>
+            <span class="buc-role">Design Ally • Fast Responder • Top Mentor</span>
+          </div>
+        </div>
+        <div class="prog-wrap"><div class="prog-bar" style="width:100%"></div></div>
+      </div>
+ 
+      <div class="badge-user-card">
+        <div class="buc-header">
+          <div class="avatar av-dark sm-av">HA</div>
+          <div>
+            <strong>Hassan Ali</strong>
+            <span class="buc-role">Code Rescuer • Bug Hunter</span>
+          </div>
+        </div>
+        <div class="prog-wrap"><div class="prog-bar" style="width:88%"></div></div>
+      </div>
+ 
+      <div class="badge-user-card">
+        <div class="buc-header">
+          <div class="avatar av-orange sm-av">SN</div>
+          <div>
+            <strong>Sara Noor</strong>
+            <span class="buc-role">Community Voice</span>
+          </div>
+        </div>
+        <div class="prog-wrap"><div class="prog-bar" style="width:74%"></div></div>
+      </div>
+ 
+    </div>
+ 
+  </div>
+ 
+</div><!-- /pg-leaderboard -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 9 — NOTIFICATIONS  (Image 3)
+═══════════════════════════════════════ -->
+<div id="pg-notifications" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-dashboard')">Dashboard</a>
+      <a onclick="go('pg-explore')">Explore</a>
+      <a class="pill-link active">Notifications</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">NOTIFICATIONS</p>
+    <h1>Stay updated on requests, helpers, and trust signals.</h1>
+  </div>
+ 
+  <div class="notif-wrap">
+    <div class="card full-card">
+      <p class="eyebrow muted">LIVE UPDATES</p>
+      <h3>Notification feed</h3>
+ 
+      <div class="notif-item">
+        <div class="notif-body"><strong>"Need help" was marked as solved</strong><span>Status • Just now</span></div>
+        <span class="notif-badge unread">Unread</span>
+      </div>
+      <div class="notif-item">
+        <div class="notif-body"><strong>Ayesha Khan offered help on "Need help."</strong><span>Match • Just now</span></div>
+        <span class="notif-badge unread">Unread</span>
+      </div>
+      <div class="notif-item">
+        <div class="notif-body"><strong>Your request "Need help" is now live in the community feed</strong><span>Request • Just now</span></div>
+        <span class="notif-badge unread">Unread</span>
+      </div>
+      <div class="notif-item">
+        <div class="notif-body"><strong>"Need help making my portfolio responsive before demo day" was marked as solved</strong><span>Status • Just now</span></div>
+        <span class="notif-badge unread">Unread</span>
+      </div>
+      <div class="notif-item">
+        <div class="notif-body"><strong>"Need help making my portfolio responsive before demo day" was marked as solved</strong><span>Status • Just now</span></div>
+        <span class="notif-badge unread">Unread</span>
+      </div>
+      <div class="notif-item">
+        <div class="notif-body"><strong>"Need help making my portfolio responsive before demo day" was marked as solved</strong><span>Status • Just now</span></div>
+        <span class="notif-badge unread">Unread</span>
+      </div>
+      <div class="notif-item">
+        <div class="notif-body"><strong>New helper matched to your responsive portfolio request</strong><span>Match • 12 min ago</span></div>
+        <span class="notif-badge unread">Unread</span>
+      </div>
+      <div class="notif-item">
+        <div class="notif-body"><strong>Your trust score increased after a solved request</strong><span>Reputation • 1 hr ago</span></div>
+        <span class="notif-badge unread">Unread</span>
+      </div>
+      <div class="notif-item">
+        <div class="notif-body"><strong>AI Center detected rising demand for interview prep</strong><span>Insight • Today</span></div>
+        <span class="notif-badge read">Read</span>
+      </div>
+ 
+    </div>
+  </div>
+ 
+</div><!-- /pg-notifications -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     PAGE 10 — AI CENTER  (Image 8)
+═══════════════════════════════════════ -->
+<div id="pg-ai-center" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a onclick="go('pg-dashboard')">Dashboard</a>
+      <a onclick="go('pg-create')">Create Request</a>
+      <a class="pill-link active">AI Center</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">AI CENTER</p>
+    <h1>See what the platform intelligence is noticing.</h1>
+    <p>AI-like insights summarize demand trends, helper readiness, urgency signals, and request recommendations.</p>
+  </div>
+ 
+  <div class="ai-stats-row">
+    <div class="stat-card">
+      <p class="eyebrow muted">TREND PULSE</p>
+      <h3>Web Development</h3>
+      <p>Most common support area based on active community requests.</p>
+    </div>
+    <div class="stat-card">
+      <p class="eyebrow muted">URGENCY WATCH</p>
+      <h2 class="big-num">2</h2>
+      <p>Requests currently flagged high priority by the urgency detector.</p>
+    </div>
+    <div class="stat-card">
+      <p class="eyebrow muted">MENTOR POOL</p>
+      <h2 class="big-num">2</h2>
+      <p>Trusted helpers with strong response history and contribution signals.</p>
+    </div>
+  </div>
+ 
+  <div class="ai-body">
+    <div class="card full-card">
+      <p class="eyebrow muted">AI RECOMMENDATIONS</p>
+      <h3>Requests needing attention</h3>
+ 
+      <div class="ai-rec">
+        <strong>Need help</strong>
+        <p>AI summary: Web Development request with high urgency. Best suited for members with relevant expertise.</p>
+        <div class="skill-row mt6"><span class="badge cat">Web Development</span><span class="badge high">High</span></div>
+      </div>
+      <div class="ai-rec">
+        <strong>Need help making my portfolio responsive before demo day</strong>
+        <p>Responsive layout issue with a short deadline. Best helpers are frontend mentors comfortable with CSS grids and media queries.</p>
+        <div class="skill-row mt6"><span class="badge cat">Web Development</span><span class="badge high">High</span></div>
+      </div>
+      <div class="ai-rec">
+        <strong>Looking for Figma feedback on a volunteer event poster</strong>
+        <p>A visual design critique request where feedback on hierarchy, spacing, and messaging would create the most value.</p>
+        <div class="skill-row mt6"><span class="badge cat2">Design</span><span class="badge med">Medium</span></div>
+      </div>
+      <div class="ai-rec">
+        <strong>Need mock interview support for internship applications</strong>
+        <p>Career coaching request focused on confidence-building, behavioral answers, and entry-level frontend interviews.</p>
+        <div class="skill-row mt6"><span class="badge cat3">Career</span><span class="badge low">Low</span></div>
+      </div>
+ 
+    </div>
+  </div>
+ 
+</div><!-- /pg-ai-center -->
+ 
+ 
+<!-- ═══════════════════════════════════════
+     DASHBOARD HUB — navigation center
+═══════════════════════════════════════ -->
+<div id="pg-dashboard" class="page">
+ 
+  <nav class="topnav">
+    <div class="brand"><span class="hbox">H</span>HelpHub AI</div>
+    <div class="nav-right">
+      <a class="pill-link active">Dashboard</a>
+      <a onclick="go('pg-explore')">Explore</a>
+      <a onclick="go('pg-messages')">Messages</a>
+      <a onclick="go('pg-notifications')">Notifications</a>
+      <a onclick="go('pg-profile')">Profile</a>
+    </div>
+  </nav>
+ 
+  <div class="dark-hero">
+    <p class="eyebrow light">DASHBOARD</p>
+    <h1 id="dash-greet">Welcome back, Ayesha Khan</h1>
+    <p>Your community hub — everything in one place.</p>
+  </div>
+ 
+  <div class="dash-grid">
+    <div class="card dash-tile" onclick="go('pg-explore')">
+      <p class="eyebrow muted">EXPLORE</p>
+      <h3>Browse Requests</h3>
+      <p>Find community help requests and see where you can contribute.</p>
+      <button class="btn-green mt10">Open Explore →</button>
+    </div>
+    <div class="card dash-tile" onclick="go('pg-create')">
+      <p class="eyebrow muted">CREATE</p>
+      <h3>Post a Request</h3>
+      <p>Need help? AI will structure your request for the best matches.</p>
+      <button class="btn-green mt10">Create Request →</button>
+    </div>
+    <div class="card dash-tile" onclick="go('pg-messages')">
+      <p class="eyebrow muted">MESSAGES</p>
+      <h3>Inbox</h3>
+      <p>Check conversations with helpers and requesters you've matched with.</p>
+      <button class="btn-green mt10">Open Messages →</button>
+    </div>
+    <div class="card dash-tile" onclick="go('pg-leaderboard')">
+      <p class="eyebrow muted">RANKINGS</p>
+      <h3>Leaderboard</h3>
+      <p>See how your trust score and contributions compare to others.</p>
+      <button class="btn-green mt10">View Board →</button>
+    </div>
+    <div class="card dash-tile" onclick="go('pg-notifications')">
+      <p class="eyebrow muted">ALERTS</p>
+      <h3>Notifications</h3>
+      <p>Stay up to date with matches, status changes, and trust signals.</p>
+      <button class="btn-green mt10">View All →</button>
+    </div>
+    <div class="card dash-tile" onclick="go('pg-ai-center')">
+      <p class="eyebrow muted">INTELLIGENCE</p>
+      <h3>AI Center</h3>
+      <p>Platform trends, urgency signals, and AI recommendation summaries.</p>
+      <button class="btn-green mt10">Open AI Center →</button>
+    </div>
+  </div>
+ 
+</div><!-- /pg-dashboard -->
+ 
+ 
+<!-- Toast -->
+<div id="toast" class="toast"></div>
+ 
+<script src="app.js"></script>
+</body>
+</html>
